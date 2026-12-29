@@ -19,7 +19,7 @@ function ScrollToTop() {
 
 function PageWrapper({ children }: { children: React.ReactNode }) {
   return (
-    <div className="flex flex-col min-h-screen bg-gray-50 pt-20">
+    <div className="flex flex-col min-h-screen bg-gray-50 pt-16 md:pt-20">
       <ScrollToTop />
       <Navbar />
       <main className="flex-grow">

@@ -43,17 +43,13 @@ export default function Home() {
       <section className={`${frame} py-16`}>
         <h2 className="text-4xl font-semibold text-primary md:text-5xl">{t('home.offer_title')}</h2>
         <p className="mt-2 text-muted-foreground">{t('home.offer_text')}</p>
-        <ul className="mt-8 flex flex-wrap gap-4">
+        <ul className="mt-8 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
           {sectors.map(({ key, Icon, color }) => (
-            <li key={key} className="flex min-w-60 flex-1">
-              <Tilt>
-                <Link href="/services" className={`flex min-h-40 w-full flex-col justify-between rounded-lg p-6 hover:brightness-110 ${color}`}>
-                  <Icon size={34} />
-                  <span className="flex items-end justify-between gap-3 font-heading text-2xl font-semibold leading-tight">
-                    {t(key)} <ArrowRight size={20} className="shrink-0" />
-                  </span>
-                </Link>
-              </Tilt>
+            <li key={key} className="flex justify-center [perspective:800px]">
+              <Link href="/services" className={`shine card-3d flex w-full max-w-sm flex-col items-center justify-center gap-3 rounded-lg p-5 text-center sm:max-w-none sm:min-h-40 sm:items-start sm:justify-between sm:p-6 sm:text-left ${color}`}>
+                <Icon size={34} className="shrink-0" />
+                <span className="font-heading text-xl font-semibold leading-tight sm:text-2xl">{t(key)}</span>
+              </Link>
             </li>
           ))}
         </ul>
@@ -62,7 +58,7 @@ export default function Home() {
       <section className="bg-secondary text-primary">
         <div className={`${frame} flex flex-wrap items-center justify-between gap-6 py-12`}>
           <div>
-            <h2 className="text-4xl font-semibold">{t('home.banner_title')}</h2>
+            <h2 className="text-2xl sm:text-3xl font-semibold">{t('home.banner_title')}</h2>
             <p className="mt-2 font-medium">{t('home.banner_text')}</p>
           </div>
           <Link href="/contact" className="inline-flex min-h-12 items-center rounded-md bg-primary px-6 font-bold text-white hover:bg-primary/90">{t('hero.cta2')}</Link>

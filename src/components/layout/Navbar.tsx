@@ -25,7 +25,7 @@ export function Navbar() {
 
   return (
     <header className="fixed top-0 z-50 w-full border-b border-border bg-background">
-      <div className="mx-auto flex h-20 max-w-[1320px] items-center justify-between px-5 sm:px-9 lg:px-12">
+      <div className="mx-auto flex h-16 md:h-20 max-w-[1320px] items-center justify-between px-5 sm:px-9 lg:px-12">
         <Link href="/" className="flex items-center gap-2.5">
           <img src={logoAbs} alt="" className="size-11 object-contain" />
           <span>
@@ -45,7 +45,7 @@ export function Navbar() {
       </div>
 
       {open && (
-        <nav className="flex flex-col items-start gap-2 border-t border-border bg-background px-5 py-4 md:hidden">
+          <nav className="flex max-h-[calc(100dvh-4rem)] flex-col items-stretch gap-2 overflow-y-auto border-t border-border bg-background px-5 py-4 md:hidden">
           {links.map(({ href, label }) => <Link key={href} href={href} onClick={() => setOpen(false)} className={linkClass(href)}>{label}</Link>)}
           {langButton}
         </nav>
