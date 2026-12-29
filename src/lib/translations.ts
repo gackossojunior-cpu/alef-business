@@ -16,6 +16,16 @@ export const translations = {
     'hero.cta': 'Découvrir le Groupe',
     'hero.cta2': 'Contactez-nous',
 
+    //Home
+    'home.title': 'Du transport à la formation',
+    'home.intro': 'Besoin de louer un véhicule, de faire livrer du matériel ou de trouver une formation ? Notre groupe réunit plusieurs entreprises qui travaillent avec les particuliers et les organisations en Afrique.',
+    'home.about_link': 'Qui sommes-nous ?',
+    'home.offer_title': 'Nos métiers',
+    'home.offer_text': 'Choisissez le domaine qui vous intéresse.',
+    'home.banner_title': 'Vous avez une question ?',
+    'home.banner_text': 'Dites-nous ce que vous cherchez. On vous aidera à trouver le bon interlocuteur.',
+    'home.region': 'Afrique',
+
     // About Teaser
     'about.teaser.title': 'Qui sommes-nous ?',
     'about.teaser.desc': 'ALEF BUSINESS SERVICES (ABS) est un groupe affilié à plusieurs entreprises ayant leurs activités respectives qui accompagne les particuliers, les entreprises et les organisations en proposant des solutions fiables, innovantes et de qualité.',
@@ -49,6 +59,10 @@ export const translations = {
     'contact.info.email': 'Email',
     'contact.info.social': 'Réseaux Sociaux',
     'contact.info.whatsapp': 'Nous contacter sur WhatsApp',
+    'contact.form.choose': 'Choisissez un domaine',
+    'contact.form.other': 'Autre demande',
+    'contact.form.sending': 'Envoi en cours...',
+    'contact.form.error': 'L’envoi a échoué. Réessayez ou écrivez-nous sur WhatsApp.',
 
     // Categories
     'cat.mobility': 'Mobilité & Logistique',
@@ -132,6 +146,16 @@ export const translations = {
     'hero.cta': 'Discover the Group',
     'hero.cta2': 'Contact Us',
 
+    //Home
+    'home.title': 'From transport to training',
+    'home.intro': 'Need to rent a vehicle, get materials delivered or find a training course? Our group brings together several companies working with individuals and organizations in Africa.',
+    'home.about_link': 'Who are we?',
+    'home.offer_title': 'What we do',
+    'home.offer_text': 'Choose the area you are interested in.',
+    'home.banner_title': 'Do you have a question?',
+    'home.banner_text': 'Tell us what you are looking for. We will help you find the right person.',
+    'home.region': 'Africa',
+
     // About Teaser
     'about.teaser.title': 'Who are we?',
     'about.teaser.desc': 'ALEF BUSINESS SERVICES (ABS) is a group affiliated with several companies with their respective activities, supporting individuals, businesses, and organizations by offering reliable, innovative, and quality solutions.',
@@ -165,6 +189,10 @@ export const translations = {
     'contact.info.email': 'Email',
     'contact.info.social': 'Social Media',
     'contact.info.whatsapp': 'Contact us on WhatsApp',
+    'contact.form.choose': 'Choose an area',
+    'contact.form.other': 'Other request',
+    'contact.form.sending': 'Sending...',
+    'contact.form.error': 'Sending failed. Please try again or message us on WhatsApp.',
 
     // Categories
     'cat.mobility': 'Mobility & Logistics',

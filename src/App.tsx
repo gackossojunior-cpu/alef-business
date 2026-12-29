@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Route, Switch, Router as WouterRouter } from 'wouter';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
@@ -8,6 +8,7 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Services from './pages/Services';
 import Contact from './pages/Contact';
+import { envoyer } from './envoi';
 
 function ScrollToTop() {
   useEffect(() => {
@@ -31,6 +32,9 @@ function PageWrapper({ children }: { children: React.ReactNode }) {
 }
 
 function App() {
+
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState('');
   // @ts-ignore
     return (
     <LanguageProvider>
